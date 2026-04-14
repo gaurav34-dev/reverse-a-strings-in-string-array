@@ -1,0 +1,13 @@
+class Main {
+    public static void main(String[] args) {
+        String str = "four score and seven years ago";
+        String strarray[] = str.split(" ");
+        
+        for (int i = strarray.length - 1; i >= 0; i--) {
+    for(int j=strarray[i].length() -1;j>=0;j--){
+        System.out.print(strarray[i].charAt(j));
+    }
+    System.out.print(" ");
+}
+
+//without using reverse function
